@@ -1,0 +1,14 @@
+C:\dev\testes\Test.Palindromo\Test.Palindromo\Test.Palindromo\bin\Debug\net10.0\Test.Palindromo.exe
+C:\dev\testes\Test.Palindromo\Test.Palindromo\Test.Palindromo\bin\Debug\net10.0\Test.Palindromo.deps.json
+C:\dev\testes\Test.Palindromo\Test.Palindromo\Test.Palindromo\bin\Debug\net10.0\Test.Palindromo.runtimeconfig.json
+C:\dev\testes\Test.Palindromo\Test.Palindromo\Test.Palindromo\bin\Debug\net10.0\Test.Palindromo.dll
+C:\dev\testes\Test.Palindromo\Test.Palindromo\Test.Palindromo\bin\Debug\net10.0\Test.Palindromo.pdb
+C:\dev\testes\Test.Palindromo\Test.Palindromo\Test.Palindromo\obj\Debug\net10.0\Test.Palindromo.GeneratedMSBuildEditorConfig.editorconfig
+C:\dev\testes\Test.Palindromo\Test.Palindromo\Test.Palindromo\obj\Debug\net10.0\Test.Palindromo.AssemblyInfoInputs.cache
+C:\dev\testes\Test.Palindromo\Test.Palindromo\Test.Palindromo\obj\Debug\net10.0\Test.Palindromo.AssemblyInfo.cs
+C:\dev\testes\Test.Palindromo\Test.Palindromo\Test.Palindromo\obj\Debug\net10.0\Test.Palindromo.csproj.CoreCompileInputs.cache
+C:\dev\testes\Test.Palindromo\Test.Palindromo\Test.Palindromo\obj\Debug\net10.0\Test.Palindromo.dll
+C:\dev\testes\Test.Palindromo\Test.Palindromo\Test.Palindromo\obj\Debug\net10.0\refint\Test.Palindromo.dll
+C:\dev\testes\Test.Palindromo\Test.Palindromo\Test.Palindromo\obj\Debug\net10.0\Test.Palindromo.pdb
+C:\dev\testes\Test.Palindromo\Test.Palindromo\Test.Palindromo\obj\Debug\net10.0\Test.Palindromo.genruntimeconfig.cache
+C:\dev\testes\Test.Palindromo\Test.Palindromo\Test.Palindromo\obj\Debug\net10.0\ref\Test.Palindromo.dll
